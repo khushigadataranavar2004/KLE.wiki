@@ -1,1 +1,4 @@
-<img src="https://github.com/khushigadataranavar2004/KLE/blob/main/dusbin.jpg"/>
+|s1no|Name|Phoneno|Photo|
+|----|----|-------|-----|
+|1|Khushi|7259371109|
+|2|KLE|123|
